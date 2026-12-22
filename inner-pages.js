@@ -1,5 +1,8 @@
 (function(){
  const data=window.RD_PRODUCTS||[];
+ const page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+ const activePage=page==='product-detail.html'?'products':page.replace('.html','').replace('index','home');
+ document.querySelectorAll('#mainNav a[data-page]').forEach(a=>{const active=a.dataset.page===activePage;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  const params=new URLSearchParams(location.search);
  const name=params.get('machine')||'';
  const current=data.find(p=>p.name.toLowerCase()===name.toLowerCase())||data[0];
