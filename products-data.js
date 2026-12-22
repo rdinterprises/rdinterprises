@@ -1,1 +1,74 @@
-window.RD_PRODUCTS=[{"category": "Film & Plastic", "name": "Five Layer Film Extrusion Line", "image": "assets/machines/product-01.jpg", "description": "Five-layer extrusion line for BOPP and PP film blowing plants."}, {"category": "Film & Plastic", "name": "High Speed Bag Making Machine", "image": "assets/machines/product-02.jpg", "description": "For carry bags and garbage bags, with servo control."}, {"category": "Film & Plastic", "name": "Side Sealing Machine", "image": "assets/machines/product-03.jpg", "description": "Side sealing at 100–120 pouches per minute."}, {"category": "Film & Plastic", "name": "H.M. Rotating Die", "image": "assets/machines/product-04.jpg", "description": "Rotating die for film and sheet extrusion."}, {"category": "Utilities", "name": "Air Compressor", "image": "assets/machines/product-05.jpg", "description": "Air compressors in various capacities."}, {"category": "Film & Plastic", "name": "Plastic Scrap Grinder / Granulator", "image": "assets/machines/product-06.jpg", "description": "For film and rigid plastic, with blower and cyclone."}, {"category": "Utilities", "name": "Water Chiller", "image": "assets/machines/product-07.jpg", "description": "Cooling for extrusion lines, 3 TR to 30 TR as needed."}, {"category": "Film & Plastic", "name": "Flexographic Printing Machine", "image": "assets/machines/product-08.jpg", "description": "2, 4 or 6 colour printing for packaging."}, {"category": "Film & Plastic", "name": "Slitting & Rewinding Machine", "image": "assets/machines/product-09.jpg", "description": "Roll-to-roll slitting with auto tension control."}, {"category": "Film & Plastic", "name": "Air Ring / Bubble Cooling System", "image": "assets/machines/product-10.jpg", "description": "Cooling system for film blowing lines."}, {"category": "Turnkey Plants", "name": "Food Oil Manufacturing Setup", "image": "assets/machines/product-11.jpg", "description": "Complete plant setup for food oil production."}, {"category": "Turnkey Plants", "name": "Spices Manufacturing Setup", "image": "assets/machines/product-12.jpg", "description": "Complete plant setup for spice processing."}, {"category": "Turnkey Plants", "name": "Atta Chakki Manufacturing Setup", "image": "assets/machines/product-13.jpg", "description": "Complete plant setup for atta and flour milling."}, {"category": "Turnkey Plants", "name": "Furniture Manufacturing Setup", "image": "assets/machines/product-14.jpg", "description": "Complete plant setup for wooden furniture."}, {"category": "Oil Expellers", "name": "Oil Expeller (Steel Body)", "image": "assets/machines/product-15.jpg", "description": "Oil expeller machine. Enquire for capacity and details."}, {"category": "Oil Expellers", "name": "Mini Oil Press", "image": "assets/machines/product-16.jpg", "description": "Compact oil press for small businesses."}, {"category": "Packaging", "name": "Automatic Packaging Line", "image": "assets/machines/product-17.jpg", "description": "Vertical packing machine for production lines."}, {"category": "Oil Expellers", "name": "Heavy Duty Oil Expeller", "image": "assets/machines/product-18.jpg", "description": "Heavy-duty oil expeller. Enquire for capacity and details."}, {"category": "Packaging", "name": "Hand Impulse Sealer", "image": "assets/machines/product-19.jpg", "description": "Hand sealing machine for packs and pouches."}, {"category": "Packaging", "name": "Band Sealing Machine", "image": "assets/machines/product-20.jpg", "description": "Continuous band sealer for pouches and packs."}, {"category": "Oil Expellers", "name": "Oil Expeller (Red)", "image": "assets/machines/product-21.jpg", "description": "Oil expeller machine. Enquire for capacity and details."}, {"category": "Turnkey Plants", "name": "Custom Machinery Setup", "image": "assets/machines/product-22.jpg", "description": "Machinery setups made for your requirement."}];
+window.RD_PRODUCTS=[
+  {
+    "category": "Assaying & Testing",
+    "name": "Assaying Lab Equipment",
+    "image": "assets/products/01_assaying_lab_equipment.png",
+    "description": "Laboratory equipment for assaying and material analysis. Contact us for configuration and technical specifications."
+  },
+  {
+    "category": "Utilities & Extraction",
+    "name": "Scrubber",
+    "image": "assets/products/02_scrubber.png",
+    "description": "Industrial scrubber system for air treatment and process exhaust applications. Enquire for capacity and configuration."
+  },
+  {
+    "category": "Weighing Equipment",
+    "name": "Micro Balance",
+    "image": "assets/products/03_micro_balance.png",
+    "description": "Precision micro balance for accurate laboratory weighing. Enquire for readability, capacity and calibration options."
+  },
+  {
+    "category": "Weighing Equipment",
+    "name": "Reception Balance",
+    "image": "assets/products/04_reception_balance.png",
+    "description": "Digital weighing balance for front-desk, counter and general weighing requirements."
+  },
+  {
+    "category": "Assaying & Testing",
+    "name": "Silver Titration Machine",
+    "image": "assets/products/05_silver_titration_machine.png",
+    "description": "Titration equipment for silver testing and analysis. Contact us for method compatibility and specifications."
+  },
+  {
+    "category": "Assaying & Testing",
+    "name": "XRF Machine",
+    "image": "assets/products/06_xrf_machine.png",
+    "description": "X-ray fluorescence analyser for material composition testing. Enquire for model, software and application details."
+  },
+  {
+    "category": "Furnaces & Heating",
+    "name": "Furnace",
+    "image": "assets/products/08_furnace.png",
+    "description": "Industrial/electric furnace for controlled heating applications. Enquire for temperature range and chamber size."
+  },
+  {
+    "category": "Furnaces & Heating",
+    "name": "5 KW 4 Furnace",
+    "image": "assets/products/5kw_4_furnace.png",
+    "description": "5 KW four-furnace configuration for multi-unit heating requirements. Confirm exact configuration and specifications with our team."
+  },
+  {
+    "category": "Security Equipment",
+    "name": "Safe Locker",
+    "image": "assets/products/09_safe_locker.png",
+    "description": "Secure locker for storage of valuables, documents and sensitive items."
+  },
+  {
+    "category": "Workshop Equipment",
+    "name": "Laser Soldering Machine",
+    "image": "assets/products/10_laser_soldering_machine.png",
+    "description": "Laser soldering equipment for precision joining and jewellery workshop applications."
+  },
+  {
+    "category": "Utilities & Power",
+    "name": "Generator",
+    "image": "assets/products/11_generator.png",
+    "description": "Generator set for backup and industrial power requirements. Enquire for rated output and fuel options."
+  },
+  {
+    "category": "Furnaces & Heating",
+    "name": "Oven",
+    "image": "assets/products/12_oven.png",
+    "description": "Industrial oven for controlled heating and drying applications. Enquire for chamber size and temperature range."
+  }
+];

@@ -8,3 +8,62 @@
 @media(max-width:900px){.home .site-header nav{gap:15px}.intro-grid,.about-grid,.process-grid{gap:35px}.stats-grid{grid-template-columns:1fr 1fr}.stats-image{display:none}.support-grid{grid-template-columns:1fr 1fr}.support-image{grid-column:1/-1;min-height:260px}}
 @media(max-width:700px){.home .site-header nav{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;padding:22px;box-shadow:0 14px 25px #0002;flex-direction:column;align-items:flex-start;gap:18px}.home .site-header nav.open{display:flex}.home .menu-toggle{display:block}.ind-hero{height:590px}.ind-hero-bg{background-position:58% center}.ind-hero:after{right:-23%;width:45%;opacity:.55}.ind-hero h1{font-size:53px;letter-spacing:-2.5px}.ind-hero-copy{max-width:90%}.hero-stamp{right:4%;bottom:78px;width:78px;height:78px}.hero-stamp b{font-size:22px}.hero-stamp span{font-size:6px}.intro-grid,.about-grid,.team-row,.process-grid,.testimonial-grid{grid-template-columns:1fr}.intro-grid{gap:30px}.intro-photo{height:260px}.intro-content h2,.about-copy h2{font-size:34px}.cap-grid{grid-template-columns:1fr}.cap-card{min-height:180px}.about-collage{height:340px;margin-left:15px}.solutions-head{align-items:flex-start;flex-direction:column}.solution-feature-grid{grid-template-columns:1fr}.feature-orange{grid-column:auto}.solution-feature{min-height:260px}.solution-feature img{min-height:260px}.team-photo{height:240px}.team-note{padding:28px}.stats-grid{grid-template-columns:1fr}.stat-list{grid-template-columns:repeat(3,1fr)}.stat-item{padding-left:10px}.stat-item b{font-size:28px}.stat-item p{font-size:9px}.project-grid,.insight-grid{grid-template-columns:1fr}.project-card img{height:230px}.process-visual{height:300px}.support-grid{grid-template-columns:1fr}.support-image{grid-column:auto;min-height:240px}.testimonial-photo{height:230px}.final-inner{flex-direction:column;align-items:flex-start}.final-inner h2{font-size:32px}.final-actions{flex-direction:row;flex-wrap:wrap}.home .section-head h2{font-size:34px}}
 @media(prefers-reduced-motion:reduce){.home *, .home *:before,.home *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.home .reveal{opacity:1;transform:none}}
+
+/* Homepage: give product cut-out photos more breathing room and a smaller visual scale. */
+.home .solution-feature img,
+.home .project-card img,
+.home .insight-card img{
+  object-fit:contain;
+  box-sizing:border-box;
+  padding:22px;
+  background:#fff;
+}
+.home .solution-feature img{padding:26px;min-height:310px}
+.home .feature-orange img{min-height:250px}
+.home .project-card img{height:220px;padding:24px}
+.home .insight-card img{height:190px;padding:22px}
+
+/* Homepage section image sizing and partner-section refinement */
+.home .intro-photo,
+.home .process-visual,
+.home .team-photo{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:#f7f5f1;
+}
+.home .intro-photo{height:350px;padding:22px;box-sizing:border-box}
+.home .intro-photo img{
+  width:76%;height:76%;object-fit:contain;filter:none;
+}
+.home .process-visual{height:390px;padding:22px;box-sizing:border-box}
+.home .process-visual img{
+  width:76%;height:78%;object-fit:contain;
+}
+.home .team-row{grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.home .team-photo{
+  height:330px;padding:24px;box-sizing:border-box;position:relative;
+}
+.home .team-photo img{
+  width:76%;height:76%;object-fit:contain;position:relative;
+}
+.home .team-photo span{
+  left:0;right:0;bottom:0;text-align:center;
+}
+.home .team-note{display:flex;flex-direction:column;justify-content:center;padding:34px}
+.home .team-note h3{max-width:440px;line-height:1.25}
+@media(max-width:760px){
+  .home .intro-photo{height:280px}
+  .home .intro-photo img{width:72%;height:72%}
+  .home .process-visual{height:280px}
+  .home .process-visual img{width:72%;height:72%}
+  .home .team-row{grid-template-columns:1fr}
+  .home .team-photo{height:260px}
+  .home .team-photo img{width:68%;height:68%}
+  .home .team-note{padding:26px}
+}
+
+/* Our Products catalogue supplied image fit */
+.inner-page #productGrid .inner-card-img{background:#fff;padding:16px;display:flex;align-items:center;justify-content:center}
+.inner-page #productGrid .inner-card-img img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
