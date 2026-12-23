@@ -25,7 +25,7 @@
  }
  const productGrid=document.getElementById('productGrid');
  if(productGrid){
-  productGrid.innerHTML=data.map(p=>`<article class="inner-card product-entry" data-category="${p.category}" data-name="${p.name.toLowerCase()}"><a class="inner-card-img" href="product-detail.html?machine=${encodeURIComponent(p.name)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="product-detail.html?machine=${encodeURIComponent(p.name)}">View product details <b>↗</b></a></div></article>`).join('');
+  productGrid.innerHTML=data.map(p=>`<article class="inner-card product-entry ${p.featured?'is-featured':''}" data-category="${p.category}" data-name="${p.name.toLowerCase()}"><a class="inner-card-img" href="product-detail.html?machine=${encodeURIComponent(p.name)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="product-detail.html?machine=${encodeURIComponent(p.name)}">View product details <b>↗</b></a></div></article>`).join('');
  }
  const search=document.getElementById('machineSearch');
  if(search){

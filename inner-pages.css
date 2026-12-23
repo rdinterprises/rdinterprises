@@ -352,3 +352,28 @@ img[src*="assets/machines/product-"] {
   .services-machine-info p { min-height:0; }
   .services-machine-cta { align-items:flex-start; flex-direction:column; padding:19px; }
 }
+
+/* Featured jewellery manufacturing range */
+.home-featured-machines{padding:82px 0 88px;background:#f8f4ed}
+.home-featured-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:30px}
+.home-featured-heading .eyebrow{color:#e96d2a;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.home-featured-heading h2{font:800 clamp(30px,4vw,44px)/1.12 Manrope,Arial,sans-serif;margin:8px 0 10px;color:#17191d;letter-spacing:-1.5px}
+.home-featured-heading h2 em{color:#e96d2a;font-style:normal}
+.home-featured-heading p:not(.eyebrow){max-width:650px;color:#737373;font-size:13px;line-height:1.7;margin:0}
+.home-featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.home-featured-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #e7d7b6;border-radius:5px;overflow:hidden;text-decoration:none;color:#17191d;box-shadow:0 7px 22px rgba(63,45,16,.055);transition:transform .25s,box-shadow .25s,border-color .25s}
+.home-featured-card:hover{transform:translateY(-5px);border-color:#d3a84c;box-shadow:0 15px 32px rgba(63,45,16,.12)}
+.home-featured-number{position:absolute;z-index:2;top:12px;left:12px;background:#102a43;color:#f7d98c;padding:6px 9px;border-radius:3px;font:800 10px Manrope,Arial,sans-serif}
+.home-featured-image{height:190px;padding:15px;background:#fff;display:flex;align-items:center;justify-content:center}
+.home-featured-image img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s}
+.home-featured-card:hover .home-featured-image img{transform:scale(1.04)}
+.home-featured-card-title{padding:14px 16px 17px;border-top:1px solid #f0e9dc;display:flex;flex-direction:column;flex:1}
+.home-featured-card-title>span{font:800 9px Manrope,Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:#b17b1b;min-height:25px}
+.home-featured-card-title h3{font:800 15px/1.35 Manrope,Arial,sans-serif;margin:4px 0 13px;min-height:41px}
+.home-featured-card-title>b{font:800 10px Manrope,Arial,sans-serif;letter-spacing:.5px;text-transform:uppercase;color:#d56c24;margin-top:auto}
+/* Keep the first twelve products visually prominent in catalogue listings. */
+.product-entry.is-featured,.services-machine-card.is-featured{border:1px solid #dfc27e;box-shadow:0 5px 18px rgba(122,87,24,.08)}
+.product-entry.is-featured .inner-tag,.services-machine-card.is-featured .services-machine-category{background:#fff3d7;color:#96630d}
+@media(max-width:950px){.home-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.home-featured-machines{padding:58px 0}.home-featured-heading{align-items:flex-start;flex-direction:column}.home-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.home-featured-image{height:155px;padding:10px}.home-featured-card-title{padding:12px}.home-featured-card-title h3{font-size:13px;min-height:50px}}
+@media(max-width:420px){.home-featured-grid{grid-template-columns:1fr}.home-featured-image{height:220px}.home-featured-card-title h3{min-height:0}}

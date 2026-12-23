@@ -1,5 +1,89 @@
 window.RD_PRODUCTS=[
   {
+    "category": "Assaying & Testing Equipment",
+    "name": "Assaying Lab Equipment",
+    "image": "assets/products/01_assaying_lab_equipment.png",
+    "description": "Laboratory equipment for assaying and testing precious metals. Contact us for configuration, installation and technical details.",
+    "featured": true
+  },
+  {
+    "category": "Air Pollution Control",
+    "name": "Scrubber",
+    "image": "assets/products/02_scrubber.png",
+    "description": "Scrubber system for collecting and treating process fumes and airborne emissions. Enquire for capacity and installation requirements.",
+    "featured": true
+  },
+  {
+    "category": "Weighing Equipment",
+    "name": "Micro Balance",
+    "image": "assets/products/03_micro_balance.png",
+    "description": "Precision micro balance for accurate laboratory weighing. Enquire for readability, capacity and calibration options.",
+    "featured": true
+  },
+  {
+    "category": "Weighing Equipment",
+    "name": "Reception Balance",
+    "image": "assets/products/04_reception_balance.png",
+    "description": "Reception weighing balance for routine weighing applications. Contact us for capacity and specification details.",
+    "featured": true
+  },
+  {
+    "category": "Assaying & Testing Equipment",
+    "name": "Silver Titration Machine",
+    "image": "assets/products/05_silver_titration_machine.png",
+    "description": "Silver titration machine for silver purity analysis. Enquire for operating details, accessories and support.",
+    "featured": true
+  },
+  {
+    "category": "Assaying & Testing Equipment",
+    "name": "XRF Machine Wiring & Setup",
+    "image": "assets/products/06_xrf_machine.png",
+    "description": "XRF analysis equipment with wiring and setup support. Contact us for system configuration and installation details.",
+    "featured": true
+  },
+  {
+    "category": "Furnaces & Heating",
+    "name": "Furnace",
+    "image": "assets/products/08_furnace.png",
+    "description": "Industrial furnace for controlled heating applications. Enquire for temperature range, chamber size and power requirements.",
+    "featured": true
+  },
+  {
+    "category": "Furnaces & Heating",
+    "name": "5 KW 4 Furnace",
+    "image": "assets/products/5kw_4_furnace.png",
+    "description": "5 KW four-furnace setup for jewellery manufacturing and processing applications. Contact us for configuration and installation details.",
+    "featured": true
+  },
+  {
+    "category": "Security & Storage",
+    "name": "Safe Locker",
+    "image": "assets/products/09_safe_locker.png",
+    "description": "Secure storage locker for valuables and important materials. Enquire for dimensions, locking system and available options.",
+    "featured": true
+  },
+  {
+    "category": "Jewellery Manufacturing Equipment",
+    "name": "Laser Soldering Machine (Sahajanand)",
+    "image": "assets/products/10_laser_soldering_machine.png",
+    "description": "Sahajanand laser soldering machine. The supplied reference identifies model ENZO SR. Contact us for machine specifications and service support.",
+    "featured": true
+  },
+  {
+    "category": "Power & Utilities",
+    "name": "Generator",
+    "image": "assets/products/11_generator.png",
+    "description": "Generator for dependable power supply to machinery and production operations. Enquire for output rating and installation details.",
+    "featured": true
+  },
+  {
+    "category": "Furnaces & Heating",
+    "name": "Oven",
+    "image": "assets/products/12_oven.png",
+    "description": "Industrial oven for controlled heating and processing applications. Contact us for capacity, temperature and configuration details.",
+    "featured": true
+  },
+  {
     "category": "Film & Plastic Machinery",
     "name": "Five Layer Film Extrusion Line",
     "image": "assets/machines/product-01-clean.png",
