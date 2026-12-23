@@ -1,11 +1,13 @@
 (function(){
  const data=window.RD_PRODUCTS||[];
  const page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
- const activePage=page==='product-detail.html'?'products':page.replace('.html','').replace('index','home');
+ const activePage=(document.body.dataset.productName||page==='product-detail.html')?'products':page.replace('.html','').replace('index','home');
  document.querySelectorAll('#mainNav a[data-page]').forEach(a=>{const active=a.dataset.page===activePage;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  const params=new URLSearchParams(location.search);
  const name=params.get('machine')||'';
- const current=data.find(p=>p.name.toLowerCase()===name.toLowerCase())||data[0];
+ const requestedName=document.body.dataset.productName||name;
+ const current=data.find(p=>p.name.toLowerCase()===requestedName.toLowerCase())||data[0];
+ const productUrl=p=>(p.slug||'product')+'.html';
  if(document.getElementById('detailName')){
   document.title=current.name+' | R.D. ENTERPRISES';
   document.getElementById('detailCrumb').textContent=current.name;
@@ -21,18 +23,18 @@
   document.getElementById('detailEnquire').href='contact.html?machine='+encodeURIComponent(current.name);
   document.getElementById('detailWhatsApp').href='https://wa.me/918685919343?text='+q;
   const related=data.filter(p=>p.name!==current.name).slice(0,3);
-  document.getElementById('relatedMachines').innerHTML=related.map(p=>`<article class="inner-card"><a class="inner-card-img" href="product-detail.html?machine=${encodeURIComponent(p.name)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="product-detail.html?machine=${encodeURIComponent(p.name)}">View details <b>↗</b></a></div></article>`).join('');
+  document.getElementById('relatedMachines').innerHTML=related.map(p=>`<article class="inner-card"><a class="inner-card-img" href="${productUrl(p)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="${productUrl(p)}">View details <b>↗</b></a></div></article>`).join('');
  }
  const productGrid=document.getElementById('productGrid');
  if(productGrid){
-  productGrid.innerHTML=data.map(p=>`<article class="inner-card product-entry ${p.featured?'is-featured':''}" data-category="${p.category}" data-name="${p.name.toLowerCase()}"><a class="inner-card-img" href="product-detail.html?machine=${encodeURIComponent(p.name)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="product-detail.html?machine=${encodeURIComponent(p.name)}">View product details <b>↗</b></a></div></article>`).join('');
+  productGrid.innerHTML=data.map(p=>`<article class="inner-card product-entry" data-category="${p.category}" data-name="${p.name.toLowerCase()}"><a class="inner-card-img" href="${productUrl(p)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="${productUrl(p)}">View product details <b>↗</b></a></div></article>`).join('');
  }
  const search=document.getElementById('machineSearch');
  if(search){
   const cards=[...document.querySelectorAll('.product-entry')];
   const count=document.getElementById('machineCount');
   const buttons=[...document.querySelectorAll('.filters .filter')];
-  let active='all';
+  let active=params.get('category')||'all';
   function filter(){
    const query=search.value.trim().toLocaleLowerCase();
    let visible=0;
@@ -58,6 +60,7 @@
    }else if(empty){empty.remove();}
   }
   buttons.forEach(button=>{
+   button.classList.toggle('active',(button.dataset.filter||'all')===active);
    button.setAttribute('aria-pressed',button.classList.contains('active')?'true':'false');
    button.addEventListener('click',()=>{
     buttons.forEach(item=>{

@@ -1,0 +1,33 @@
+R.D. ENTERPRISES SEO DEPLOYMENT
+Canonical domain: https://rdenterprisees.com
+
+FILES ADDED
+- robots.txt: allows normal crawling and points crawlers to sitemap.xml
+- sitemap.xml: includes the main pages and 34 crawlable product detail URLs
+- 34 static product detail pages with unique title, description, canonical URL and Product structured data
+
+ON-PAGE SEO
+- Unique page titles and meta descriptions
+- Canonical URLs using HTTPS and the non-www domain
+- Open Graph and Twitter sharing metadata
+- Organization and WebSite structured data on the homepage
+- Product structured data on individual product pages
+- Descriptive product-specific URLs
+
+DEPLOYMENT
+1. Back up the current website files.
+2. Upload the COMPLETE contents of this folder to the hosting document root (public_html or equivalent), preserving the assets folder and all HTML/JS/CSS files.
+3. Confirm these URLs load:
+   https://rdenterprisees.com/robots.txt
+   https://rdenterprisees.com/sitemap.xml
+4. In Google Search Console, add/verify the Domain property for rdenterprisees.com using DNS TXT verification.
+5. Submit https://rdenterprisees.com/sitemap.xml in Search Console > Sitemaps.
+6. Use URL Inspection for the homepage, /products.html and priority product pages, then click Request Indexing.
+7. Add the same website to Bing Webmaster Tools and submit the sitemap.
+
+IMPORTANT
+- Google decides whether and when to crawl, index and rank pages. No file or setting can guarantee indexing or a ranking position.
+- Keep HTTPS working and redirect http:// and www to https://rdenterprisees.com/ (one canonical host).
+- Do not block CSS, JS or product images in robots.txt.
+- Confirm the company address, proprietor, phone, email and GSTIN shown on the website are correct before publishing.
+- Product specifications are enquiry-led; do not add unverified technical claims, prices or stock availability.

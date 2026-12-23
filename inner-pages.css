@@ -353,27 +353,28 @@ img[src*="assets/machines/product-"] {
   .services-machine-cta { align-items:flex-start; flex-direction:column; padding:19px; }
 }
 
-/* Featured jewellery manufacturing range */
-.home-featured-machines{padding:82px 0 88px;background:#f8f4ed}
-.home-featured-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:30px}
-.home-featured-heading .eyebrow{color:#e96d2a;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
-.home-featured-heading h2{font:800 clamp(30px,4vw,44px)/1.12 Manrope,Arial,sans-serif;margin:8px 0 10px;color:#17191d;letter-spacing:-1.5px}
-.home-featured-heading h2 em{color:#e96d2a;font-style:normal}
-.home-featured-heading p:not(.eyebrow){max-width:650px;color:#737373;font-size:13px;line-height:1.7;margin:0}
-.home-featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
-.home-featured-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #e7d7b6;border-radius:5px;overflow:hidden;text-decoration:none;color:#17191d;box-shadow:0 7px 22px rgba(63,45,16,.055);transition:transform .25s,box-shadow .25s,border-color .25s}
-.home-featured-card:hover{transform:translateY(-5px);border-color:#d3a84c;box-shadow:0 15px 32px rgba(63,45,16,.12)}
-.home-featured-number{position:absolute;z-index:2;top:12px;left:12px;background:#102a43;color:#f7d98c;padding:6px 9px;border-radius:3px;font:800 10px Manrope,Arial,sans-serif}
-.home-featured-image{height:190px;padding:15px;background:#fff;display:flex;align-items:center;justify-content:center}
-.home-featured-image img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s}
-.home-featured-card:hover .home-featured-image img{transform:scale(1.04)}
-.home-featured-card-title{padding:14px 16px 17px;border-top:1px solid #f0e9dc;display:flex;flex-direction:column;flex:1}
-.home-featured-card-title>span{font:800 9px Manrope,Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:#b17b1b;min-height:25px}
-.home-featured-card-title h3{font:800 15px/1.35 Manrope,Arial,sans-serif;margin:4px 0 13px;min-height:41px}
-.home-featured-card-title>b{font:800 10px Manrope,Arial,sans-serif;letter-spacing:.5px;text-transform:uppercase;color:#d56c24;margin-top:auto}
-/* Keep the first twelve products visually prominent in catalogue listings. */
-.product-entry.is-featured,.services-machine-card.is-featured{border:1px solid #dfc27e;box-shadow:0 5px 18px rgba(122,87,24,.08)}
-.product-entry.is-featured .inner-tag,.services-machine-card.is-featured .services-machine-category{background:#fff3d7;color:#96630d}
-@media(max-width:950px){.home-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.home-featured-machines{padding:58px 0}.home-featured-heading{align-items:flex-start;flex-direction:column}.home-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.home-featured-image{height:155px;padding:10px}.home-featured-card-title{padding:12px}.home-featured-card-title h3{font-size:13px;min-height:50px}}
-@media(max-width:420px){.home-featured-grid{grid-template-columns:1fr}.home-featured-image{height:220px}.home-featured-card-title h3{min-height:0}}
+/* Featured Jewellery Equipment range */
+.jewellery-featured-section{padding:76px 0;background:#f7f5f1}
+.jewellery-featured-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:30px}
+.jewellery-featured-head .eyebrow{margin-bottom:10px}
+.jewellery-featured-head h2{font:800 clamp(30px,3.8vw,46px)/1.12 Manrope,sans-serif;letter-spacing:-1.5px;margin:0 0 12px}
+.jewellery-featured-head h2 em{color:var(--red);font-style:normal}
+.jewellery-featured-head p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.7;margin:0;max-width:620px}
+.jewellery-featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.jewellery-featured-card{position:relative;display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #e7e3dc;border-radius:16px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.jewellery-featured-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px #20202016}
+.jewellery-featured-number{position:absolute;z-index:2;top:12px;left:12px;background:#191b22;color:#fff;border-radius:30px;padding:6px 10px;font-size:10px;font-weight:800}
+.jewellery-featured-image{height:235px;padding:16px;background:#fff;display:flex;align-items:center;justify-content:center}
+.jewellery-featured-image img{width:100%;height:100%;object-fit:contain;display:block}
+.jewellery-featured-info{padding:16px 18px 19px;border-top:1px solid #f0eee9}
+.jewellery-featured-info>span{font-size:9px;letter-spacing:1.2px;font-weight:800;color:#d65c21}
+.jewellery-featured-info h3{font:800 15px/1.35 Manrope,sans-serif;margin:8px 0 13px;min-height:40px}
+.jewellery-featured-info>b{font-size:11px}
+.inner-grid .inner-card-img{height:270px;padding:14px;background:#f8f7f4;display:flex;align-items:center;justify-content:center}
+.inner-grid .inner-card-img img{width:100%;height:100%;object-fit:contain}
+.services-machine-photo{height:270px!important;padding:14px;background:#f8f7f4!important;display:flex;align-items:center;justify-content:center}
+.services-machine-photo img{width:100%;height:100%;object-fit:contain!important}
+.inner-product-mainimg{padding:20px}
+.inner-product-mainimg img{object-fit:contain}
+@media(max-width:900px){.jewellery-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.jewellery-featured-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:640px){.jewellery-featured-section{padding:52px 0}.jewellery-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.jewellery-featured-image{height:185px;padding:10px}.jewellery-featured-info{padding:13px}.jewellery-featured-info h3{font-size:13px;min-height:52px}.inner-grid .inner-card-img,.services-machine-photo{height:220px!important}}
