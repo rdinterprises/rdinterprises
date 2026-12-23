@@ -28,7 +28,50 @@
   productGrid.innerHTML=data.map(p=>`<article class="inner-card product-entry" data-category="${p.category}" data-name="${p.name.toLowerCase()}"><a class="inner-card-img" href="product-detail.html?machine=${encodeURIComponent(p.name)}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a><div class="inner-card-body"><span class="inner-tag">${p.category}</span><h3>${p.name}</h3><p>${p.description}</p><a class="inner-link" href="product-detail.html?machine=${encodeURIComponent(p.name)}">View product details <b>↗</b></a></div></article>`).join('');
  }
  const search=document.getElementById('machineSearch');
- if(search){const cards=[...document.querySelectorAll('.product-entry')],count=document.getElementById('machineCount');let active='all';function filter(){let n=0;cards.forEach(c=>{const ok=(active==='all'||c.dataset.category===active)&&c.dataset.name.includes(search.value.toLowerCase());c.hidden=!ok;if(ok)n++;});count.textContent=n+' products';}search.addEventListener('input',filter);document.querySelectorAll('.filters .filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters .filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;filter();}));filter();}
+ if(search){
+  const cards=[...document.querySelectorAll('.product-entry')];
+  const count=document.getElementById('machineCount');
+  const buttons=[...document.querySelectorAll('.filters .filter')];
+  let active='all';
+  function filter(){
+   const query=search.value.trim().toLocaleLowerCase();
+   let visible=0;
+   cards.forEach(card=>{
+    const category=(card.dataset.category||'').trim().toLocaleLowerCase();
+    const name=(card.dataset.name||'').toLocaleLowerCase();
+    const categoryMatch=active==='all'||category===active.toLocaleLowerCase();
+    const searchMatch=!query||name.includes(query)||category.includes(query);
+    const show=categoryMatch&&searchMatch;
+    card.hidden=!show;
+    if(show)visible++;
+   });
+   count.textContent=visible+' '+(visible===1?'product':'products');
+   let empty=document.getElementById('noMachineResults');
+   if(!visible){
+    if(!empty){
+     empty=document.createElement('p');
+     empty.id='noMachineResults';
+     empty.className='no-machine-results';
+     empty.textContent='No machines found. Try another search or category.';
+     productGrid.appendChild(empty);
+    }
+   }else if(empty){empty.remove();}
+  }
+  buttons.forEach(button=>{
+   button.setAttribute('aria-pressed',button.classList.contains('active')?'true':'false');
+   button.addEventListener('click',()=>{
+    buttons.forEach(item=>{
+     const selected=item===button;
+     item.classList.toggle('active',selected);
+     item.setAttribute('aria-pressed',selected?'true':'false');
+    });
+    active=button.dataset.filter||'all';
+    filter();
+   });
+  });
+  search.addEventListener('input',filter);
+  filter();
+ }
  const form=document.getElementById('enquiryForm');
  if(form){const m=params.get('machine');if(m)form.querySelector('textarea').value='I am interested in '+m+'. Please share more details.';form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form);const message=['Machinery enquiry from RD Enterprises website','Name: '+f.get('name'),'Phone: '+f.get('phone'),'Email: '+f.get('email'),'Category: '+f.get('machine'),'Requirement: '+f.get('message')].join('\n');window.open('https://wa.me/918685919343?text='+encodeURIComponent(message),'_blank');});}
 })();

@@ -82,3 +82,342 @@
 @keyframes rd-spin{to{transform:rotate(360deg)}}
 @keyframes rd-progress{0%{transform:translateX(-110%)}100%{transform:translateX(360%)}}
 @media(prefers-reduced-motion:reduce){.loader-mark:before,.loader-track i{animation:none}.site-loader{transition:none}}
+
+/* Product photography: keep complete machinery visible and sharp */
+.home .project-card img,.home .solution-feature img,.home .intro-photo img,.home .about-main,.home .about-small,.home .team-photo img,.home .process-visual img,.home .insight-card img{object-fit:contain;background:#fff;mix-blend-mode:multiply}
+.home .project-card img{padding:18px}
+.home .solution-feature img{padding:18px}
+.home .intro-photo img,.home .team-photo img,.home .process-visual img{padding:12px}
+
+/* Homepage enquiry section: show the entire machine without zoom/cropping. */
+.home .support-machine-visual{position:relative;min-height:320px;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;padding:0;box-sizing:border-box}.home .support-machine-visual>img{position:absolute;inset:0;width:100%;height:100%;padding:22px 18px 78px;box-sizing:border-box;object-fit:contain;object-position:center;background:#fff;mix-blend-mode:multiply}.home .support-machine-visual>div{z-index:1;left:0;right:0;bottom:0;padding:17px 20px;background:linear-gradient(transparent,rgba(15,18,22,.94) 25%);color:#fff;font-size:11px;line-height:1.5}.home .support-machine-visual>div b{margin-top:5px;font-size:18px;line-height:1.25}@media(max-width:900px){.home .support-machine-visual{min-height:280px}}
+
+
+/* Homepage category cards: keep machine photos clean and untinted.
+   The colour belongs to the text panel only; the photo sits on white. */
+.solution-feature {
+  background: transparent;
+}
+.solution-feature > div {
+  position: relative;
+  z-index: 1;
+}
+.solution-feature > img {
+  display: block;
+  align-self: stretch;
+  width: 100%;
+  height: 100%;
+  min-height: 310px;
+  padding: 18px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+  mix-blend-mode: normal;
+  filter: none;
+  opacity: 1;
+}
+.solution-feature.feature-orange {
+  background: transparent;
+}
+.solution-feature.feature-orange > div {
+  background: #f47724;
+  color: #ffffff;
+}
+.solution-feature.feature-light > div {
+  background: #ffdf9b;
+  color: #1d1b18;
+}
+.solution-feature.feature-dark > div {
+  background: #292929;
+  color: #ffffff;
+}
+.solution-feature.feature-orange > img {
+  min-height: 250px;
+}
+@media (max-width: 760px) {
+  .solution-feature {
+    grid-template-columns: 1fr 1fr;
+    min-height: 250px;
+  }
+  .solution-feature > img {
+    min-height: 250px;
+    padding: 12px;
+  }
+}
+@media (max-width: 520px) {
+  .solution-feature {
+    grid-template-columns: 1fr;
+  }
+  .solution-feature > div {
+    min-height: 220px;
+  }
+  .solution-feature > img,
+  .solution-feature.feature-orange > img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+}
+
+
+/* Home page – enquiry process visual: clean product photo, no dark inset. */
+.ind-process .process-visual-clean {
+  height: 480px;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #f7f6f3;
+}
+.ind-process .process-visual-clean > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 34px 30px 58px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  background: #f7f6f3;
+  filter: none;
+  opacity: 1;
+}
+.ind-process .process-visual-clean .process-caption {
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  right: auto;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  background: #f47724;
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .ind-process .process-visual-clean { height: 340px; }
+  .ind-process .process-visual-clean > img { padding: 20px 16px 58px; }
+  .ind-process .process-visual-clean .process-caption { min-height: 48px; padding: 0 18px; }
+}
+
+
+/* Homepage approach section: use a different machine and preserve its true colours. */
+.testimonial-photo.approach-machine-photo {
+  height: 360px;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 22px;
+  box-sizing: border-box;
+  background: #f7f6f3;
+}
+.testimonial-photo.approach-machine-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: none;
+  opacity: 1;
+  mix-blend-mode: normal;
+}
+@media (max-width: 760px) {
+  .testimonial-photo.approach-machine-photo {
+    height: 280px;
+    padding: 15px;
+  }
+}
+
+
+/* Explore equipment categories: remove photo backplates and use one clean card background. */
+.ind-insights .insight-card {
+  background: #ffffff;
+}
+.ind-insights .insight-card img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  padding: 12px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+  filter: none;
+  opacity: 1;
+  mix-blend-mode: normal;
+}
+
+
+/* Consistent machine-image presentation across home and inner pages.
+   Transparent machine cut-outs reveal one uniform neutral surface. */
+:root { --rd-machine-image-bg: #f8f4ed; }
+img[src*="assets/machines/product-"] {
+  background: var(--rd-machine-image-bg) !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}
+.intro-photo img,
+.team-photo img,
+.project-card img,
+.process-visual img,
+.testimonial-photo img,
+.insight-card img,
+.solution-feature img,
+.support-image img {
+  background: var(--rd-machine-image-bg) !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}
+.product-photo,
+.services-machine-photo,
+.product-photo img,
+.services-machine-photo img {
+  background: var(--rd-machine-image-bg) !important;
+}
+.product-photo img,
+.services-machine-photo img {
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 14px;
+  box-sizing: border-box;
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}
+
+
+/* Our Machines: clean spacing and consistent category filter controls. */
+body.inner-page .catalog-tools {
+  margin-top: 30px;
+  margin-bottom: 22px;
+  align-items: center;
+}
+body.inner-page .catalog-tools .search {
+  min-height: 48px;
+  box-sizing: border-box;
+}
+body.inner-page .filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 30px;
+  padding: 0 0 2px;
+}
+body.inner-page .filters .filter {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 1px solid #e4e1dc;
+  border-radius: 999px;
+  background: #fff;
+  color: #202020;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+body.inner-page .filters .filter:hover,
+body.inner-page .filters .filter:focus-visible {
+  border-color: #191b22;
+  background: #f4f2ef;
+  color: #191b22;
+  outline: none;
+}
+body.inner-page .filters .filter.active {
+  border-color: #191b22;
+  background: #191b22;
+  color: #fff;
+}
+body.inner-page #productGrid {
+  clear: both;
+  align-items: stretch;
+}
+body.inner-page #productGrid .inner-card[hidden] {
+  display: none !important;
+}
+@media (max-width: 720px) {
+  body.inner-page .catalog-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  body.inner-page .catalog-tools .search {
+    width: 100%;
+  }
+  body.inner-page .catalog-tools #machineCount {
+    align-self: flex-end;
+  }
+  body.inner-page .filters {
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  body.inner-page .filters .filter {
+    min-height: 39px;
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+}
+
+body.inner-page .no-machine-results{grid-column:1/-1;margin:0;padding:28px;border:1px solid #e7e2d9;color:#6d6d6d;background:#f8f4ed;text-align:center;}
+
+
+/* FINAL FIX: one identical background behind every machine/product image. */
+:root { --rd-product-surface: #f8f4ed; }
+
+.inner-page #productGrid .inner-card-img,
+.inner-page .inner-card-img,
+.services-machine-photo,
+.product-photo,
+.product-detail-image,
+.product-gallery,
+.home .insight-card .insight-image,
+.home .feature-image,
+.home .machine-image,
+.home .product-image {
+  background-color: var(--rd-product-surface) !important;
+  background-image: none !important;
+}
+
+.inner-page #productGrid .inner-card-img img,
+.inner-page .inner-card-img img,
+.services-machine-photo img,
+.product-photo img,
+.product-detail-image img,
+.product-gallery img,
+img[src*="assets/machines/product-"] {
+  background-color: var(--rd-product-surface) !important;
+  background-image: none !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}
+
+/* Avoid white image panels over the shared surface; keep full machine visible. */
+.inner-page #productGrid .inner-card-img {
+  padding: 16px;
+  box-sizing: border-box;
+}
+.inner-page #productGrid .inner-card-img img {
+  padding: 0 !important;
+  width: 100%;
+  height: 100%;
+}
+.services-machine-photo img,
+.product-photo img {
+  padding: 14px;
+  box-sizing: border-box;
+}

@@ -1,19 +1,22 @@
 R.D. ENTERPRISES WEBSITE
 
-This is a static multi-page website. The home page has been redesigned with an industrial layout inspired by the supplied Induscore reference, adapted to R.D. ENTERPRISES content and existing machine photographs.
+Updated catalogue: 22 industrial machinery products with high-resolution individual product photographs.
 
-Pages:
-- index.html: redesigned home page
-- products.html: machine catalogue
-- services.html: machinery enquiry services
-- about.html: company information
-- contact.html: contact/enquiry page
+HOW TO RUN
+1. Extract the complete ZIP folder.
+2. Open index.html in a browser, or deploy the folder to your static hosting provider.
+3. Keep the assets folder and all HTML/CSS/JS files in their existing relative locations.
 
-Run locally:
-1. Extract the ZIP.
-2. Open the R.D.-ENTERPRISES-website folder.
-3. Open index.html in a browser, or serve the folder with a local static web server.
+PRODUCT CATALOGUE
+The Products page includes search and category filters. Each product opens a detail page and enquiry links. Product images are stored in assets/machines/product-01.jpg through product-22.jpg.
 
-The home page includes responsive layouts, mobile navigation, smooth scrolling, reveal-on-scroll animations, and WhatsApp enquiry access.
+CONTACT
+Phone / WhatsApp: +91 8685919343
+Email: rdinterprises77@gmail.com
 
-Contact details and machine catalogue content are retained from the supplied project files. Replace or verify any business information before publishing.
+Note: Product capacities, prices and detailed specifications are intentionally enquiry-based; confirm actual specifications before publishing commercial claims.
+
+LATEST UPDATE
+- Services page displays all 22 machine photos in a responsive catalogue grid.
+- Machine photos use object-fit: contain so the full equipment remains visible.
+- Homepage enquiry-support image uses the automatic packaging line and avoids cropping/zoom.
